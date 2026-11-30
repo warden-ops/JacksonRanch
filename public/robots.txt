@@ -1,4 +1,5 @@
 User-agent: *
-Allow: /
+Disallow: /
 
+# Domaine d aperçu Roy Marketing, non indexé.
 Sitemap: https://jacksonranch.roymarketing.ca/sitemap.xml
