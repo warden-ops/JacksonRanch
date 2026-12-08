@@ -2,6 +2,8 @@
 import Base from "../layouts/Base.astro";
 import Media from "./Media.astro";
 import BookForm from "./BookForm.astro";
+import PricingBand from "./PricingBand.astro";
+import SeasonGallery from "./SeasonGallery.astro";
 import { clips, contact, licenses, route, type Locale } from "../data/site";
 import { ui } from "../i18n/ui";
 import { gallery, lodgePhotos, team } from "../content/gallery";
@@ -263,6 +265,12 @@ const crumbs = [
         </section>
       );
     }
+    if (block.type === "pricing") {
+      return <PricingBand locale={locale} />;
+    }
+    if (block.type === "season") {
+      return <SeasonGallery locale={locale} tone="paper" />;
+    }
     if (block.type === "gallery") {
       return (
         <section class="section section-paper">
@@ -290,16 +298,12 @@ const crumbs = [
                   <img src={person.src} width={person.w} height={person.h} alt={person.alt[locale]} loading="lazy" decoding="async" />
                   <div>
                     <h3>{person.name}</h3>
-                    {person.kind === "vanessa" && (
-                      <p>{t.vanessaRole}<br /><a href={`tel:${contact.vanessaTel}`}>{contact.vanessaDisplay}</a> <span class="tag">{t.pending}</span></p>
-                    )}
                     {person.kind === "charles" && (
                       <p>{t.charlesRole}<br /><a href={`tel:${contact.charlesTel}`}>{contact.charlesDisplay}</a></p>
                     )}
                     {person.kind === "jonathan" && (
-                      <p><span class="tag">{t.pending}</span><br /><span class="fine">{t.jonathanNote}</span></p>
+                      <p>{t.jonathanRole}<br /><a href={`tel:${contact.jonathanTel}`}>{contact.jonathanDisplay}</a></p>
                     )}
-                    {person.kind === "vanessa" && <p class="fine">{t.vanessaNote}</p>}
                   </div>
                 </article>
               ))}

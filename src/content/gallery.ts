@@ -119,6 +119,45 @@ export const gallery: GalleryItem[] = [
   },
 ];
 
+export const season2026: GalleryItem[] = [
+  {
+    src: "/photos/chasseurs-saison-2026-wapiti-prairie-1200.webp",
+    w: 1200,
+    h: 900,
+    alt: { fr: "Deux chasseurs et leur wapiti dans la prairie, saison 2026", en: "Two hunters and their elk in the meadow, 2026 season" },
+  },
+  {
+    src: "/photos/chasseurs-saison-2026-wapiti-fougeres-1200.webp",
+    w: 1200,
+    h: 900,
+    alt: { fr: "Deux chasseurs avec un trophée de wapiti dans les fougères d'automne, saison 2026", en: "Two hunters with an elk trophy in autumn ferns, 2026 season" },
+  },
+  {
+    src: "/photos/chasseurs-saison-2026-wapiti-foret-800.webp",
+    w: 800,
+    h: 600,
+    alt: { fr: "Chasseurs et wapiti en forêt d'automne, saison 2026", en: "Hunters and an elk in the autumn forest, 2026 season" },
+  },
+  {
+    src: "/photos/chasseurs-saison-2026-wapiti-champ-1200.webp",
+    w: 1200,
+    h: 900,
+    alt: { fr: "Chasseur et son wapiti au champ, au coucher du soleil, saison 2026", en: "Hunter and his elk in the field at sunset, 2026 season" },
+  },
+  {
+    src: "/photos/chasseur-saison-2026-trophee-neige-1200.webp",
+    w: 1200,
+    h: 900,
+    alt: { fr: "Chasseur en dossard orange avec son trophée dans la première neige, saison 2026", en: "Hunter in an orange vest with his trophy in the first snow, 2026 season" },
+  },
+  {
+    src: "/photos/ranch-vallee-automne-2026-1200.webp",
+    w: 1200,
+    h: 900,
+    alt: { fr: "Vallée et forêts d'automne vues du ranch", en: "Valley and autumn forests seen from the ranch" },
+  },
+];
+
 export const lodgePhotos: GalleryItem[] = [
   {
     src: "/photos/lodge-salon-poele-465.webp",
@@ -171,14 +210,6 @@ export const lodgePhotos: GalleryItem[] = [
 ];
 
 export const team = [
-  {
-    name: "Vanessa Garneau",
-    src: "/photos/equipe-vanessa-1200.webp",
-    w: 1200,
-    h: 1258,
-    kind: "vanessa" as const,
-    alt: { fr: "Portrait de Vanessa Garneau", en: "Portrait of Vanessa Garneau" },
-  },
   {
     name: "Charles Verdo",
     src: "/photos/equipe-charles-verdo-1200.webp",

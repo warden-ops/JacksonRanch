@@ -28,6 +28,8 @@ export type Block =
   | { type: "list"; title: string; intro?: string; items: string[] }
   | { type: "note"; text: string; href?: string; hrefLabel?: string }
   | { type: "gallery" }
+  | { type: "season" }
+  | { type: "pricing" }
   | { type: "team" }
   | { type: "faq"; items: { q: string; a: string }[] }
   | { type: "videos" }

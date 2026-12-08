@@ -1,0 +1,40 @@
+---
+import { route, type Locale } from "../data/site";
+import { ui } from "../i18n/ui";
+import CallLines from "./CallLines.astro";
+
+interface Props { locale: Locale; }
+const { locale } = Astro.props;
+const t = ui[locale];
+const items = locale === "fr"
+  ? [
+      { title: "Wapiti", text: "Trophées de 400 à 720 points SCI.", price: "USD, sur demande" },
+      { title: "Cerf rouge", text: "Trophées à partir de 350 points SCI.", price: "USD, sur demande" },
+      { title: "Hébergement", text: "Plan Américain (repas inclus) ou plan Européen (vous cuisinez), par jour et par personne.", price: "USD, sur demande" },
+    ]
+  : [
+      { title: "Elk", text: "Trophies from 400 to 720 SCI.", price: "USD, on request" },
+      { title: "Red stag", text: "Trophies from 350 SCI.", price: "USD, on request" },
+      { title: "Lodging", text: "American plan (meals included) or European plan (you cook), per day and per person.", price: "USD, on request" },
+    ];
+---
+
+<section class="section pricing-band" id="tarifs" aria-labelledby="pricing-title">
+  <div class="wrap">
+    <p class="eyebrow">{t.pricesTitle}</p>
+    <h2 id="pricing-title">{t.pricesUsd}</h2>
+    <p class="narrow">{t.pricesText}</p>
+    <div class="price-grid">
+      {items.map((item) => (
+        <article class="price-card">
+          <h3>{item.title}</h3>
+          <p>{item.text}</p>
+          <p class="price-tag"><span class="usd">$ USD</span> {item.price.replace(/^USD, /, "")}</p>
+        </article>
+      ))}
+    </div>
+    <p class="fine">{t.pricesNote}</p>
+    <CallLines locale={locale} tone="dark" />
+    <p><a class="btn btn-primary" href={`${route(locale, "book")}#formulaire`}>{t.rateCard}</a></p>
+  </div>
+</section>

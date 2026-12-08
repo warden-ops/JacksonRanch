@@ -49,18 +49,14 @@ export type ClipKey = keyof typeof clips;
 
 export const contact = {
   email: "info@jacksonranchelkoutfitters.com",
-  // TODO: Vanessa. Le site publie 819 580-9218. Une signature courriel indique 819 565-9076. GHL a aussi note 819 580-9210. A confirmer.
-  vanessaTel: "+18195809218",
-  vanessaDisplay: "819 580-9218",
-  vanessaAlt: "819 565-9076",
-  // Charles, numero publie, aucun conflit releve.
+  // Appels en francais : Jonathan Verdo (confirme par Alexandre, 2026-12-08).
+  jonathanTel: "+18195729076",
+  jonathanDisplay: "819 572-9076",
+  // Appels en anglais : Charles Verdo (signature courriel du ranch, ligne English).
   charlesTel: "+18198228051",
   charlesDisplay: "819 822-8051",
-  // TODO: Jonathan. 819 572-9076 a certains endroits, 819 580-9218 a cote de son nom sur A propos. A confirmer. Ne pas en choisir un.
-  jonathanCandidates: ["819 572-9076", "819 580-9218"],
   // TODO: adresse. Site: 375, 9e Rang, Saint-Isidore-de-Clifton (Quebec) J0B 2X0.
   // Signature courriel: 23, rue des Perles, Sherbrooke (non reprise sur les pages marketing).
-  // Declaration actuelle: 2295, chemin Saint-Roch Nord, Sherbrooke (Quebec) J1N 0H2.
   ranch: {
     street: "375, 9e Rang",
     locality: "Saint-Isidore-de-Clifton",
@@ -68,7 +64,6 @@ export const contact = {
     postal: "J0B 2X0",
     country: "CA",
   },
-  legalStreet: "2295, chemin Saint-Roch Nord, Sherbrooke (Québec) J1N 0H2",
   maps: "https://www.google.com/maps/search/?api=1&query=375+9e+Rang,+Saint-Isidore-de-Clifton,+QC+J0B+2X0",
   facebook: "https://www.facebook.com/JacksonRanchELKoutfitters/",
   instagram: "https://www.instagram.com/jackson.ranch_elk_outfitters/",

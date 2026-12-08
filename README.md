@@ -32,7 +32,7 @@ Les faits en conflit restent marqués « À confirmer », avec un TODO dans le c
 
 - Tarifs : sur demande. Aucun montant n'est affiché.
 - Conditions de la chasse garantie.
-- Téléphone de Vanessa, et téléphone de Jonathan.
+- Téléphones : Jonathan (français) et Charles (anglais).
 - Temps de route depuis Montréal (2 h ou 2 h 30).
 - Adresse à afficher (le ranch, ou l'une des adresses de Sherbrooke).
 - Destinataire du formulaire. Le formulaire se valide dans le navigateur, consentement Loi 25 compris, et n'envoie rien.

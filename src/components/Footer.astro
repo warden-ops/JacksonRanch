@@ -6,9 +6,6 @@ interface Props { locale: Locale; }
 const { locale } = Astro.props;
 const t = ui[locale];
 const year = 2026;
-const callTel = locale === "fr" ? contact.vanessaTel : contact.charlesTel;
-const callDisplay = locale === "fr" ? contact.vanessaDisplay : contact.charlesDisplay;
-const callWho = locale === "fr" ? "Vanessa Garneau" : "Charles Verdo";
 ---
 
 <footer class="site-footer">
@@ -38,8 +35,8 @@ const callWho = locale === "fr" ? "Vanessa Garneau" : "Charles Verdo";
         <a href={`mailto:${contact.email}`}>{contact.email}</a>
       </p>
       <p>
-        <a href={`tel:${callTel}`}>{callWho}, {callDisplay}</a>
-        {locale === "fr" && <span class="tag">{t.pending}</span>}
+        <a href={`tel:${contact.jonathanTel}`}>{t.callFr} : Jonathan Verdo, {contact.jonathanDisplay}</a><br />
+        <a href={`tel:${contact.charlesTel}`}>{t.callEn} : Charles Verdo, {contact.charlesDisplay}</a>
       </p>
     </div>
     <div>

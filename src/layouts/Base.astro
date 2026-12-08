@@ -35,7 +35,12 @@ const business = {
   url: `${SITE}/`,
   image: og,
   email: contact.email,
-  telephone: contact.vanessaTel,
+  telephone: locale === "fr" ? contact.jonathanTel : contact.charlesTel,
+  founder: { "@type": "Organization", name: locale === "fr" ? "Famille Verdo" : "The Verdo family" },
+  contactPoint: [
+    { "@type": "ContactPoint", telephone: contact.jonathanTel, contactType: "reservations", availableLanguage: "French", name: "Jonathan Verdo" },
+    { "@type": "ContactPoint", telephone: contact.charlesTel, contactType: "reservations", availableLanguage: "English", name: "Charles Verdo" },
+  ],
   address: {
     "@type": "PostalAddress",
     streetAddress: contact.ranch.street,

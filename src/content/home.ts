@@ -35,8 +35,8 @@ export const home = {
     reviewsText: "Ces chasseurs ont laissé un avis sur la fiche Google du ranch. Le nombre d'avis et la note moyenne ne sont pas vérifiés, alors nous ne les affichons pas.",
     reviewsLink: "Chercher la fiche Google",
     names: ["Tristan Grégoire", "Pierre-Luc Perreault", "Jean-Sébastien Paré", "Patrick Proulx", "Maxime Boutin"],
-    storyTitle: "La famille Verdo-Garneau",
-    storyText: "Une famille de chasseurs, un ranch qui porte le nom de leur fils. Depuis 2019, la famille Verdo-Garneau accueille chaque groupe personnellement. Le lodge a été construit à l'été 2021.",
+    storyTitle: "La famille Verdo",
+    storyText: "Une famille de chasseurs, un ranch qui porte le nom de leur fils. Fondé en 2019 par la famille Verdo, le ranch accueille chaque groupe personnellement. Le lodge a été construit à l'été 2021.",
     storyLink: "Lire l'histoire",
   },
   en: {
@@ -73,8 +73,8 @@ export const home = {
     reviewsText: "These hunters left a review on the ranch's Google listing. The review count and average rating are not verified, so we do not display them.",
     reviewsLink: "Search the Google listing",
     names: ["Tristan Grégoire", "Pierre-Luc Perreault", "Jean-Sébastien Paré", "Patrick Proulx", "Maxime Boutin"],
-    storyTitle: "The Verdo-Garneau family",
-    storyText: "A family of hunters, and a ranch named for their son. Since 2019, the Verdo-Garneau family has welcomed each group in person. The lodge was built in the summer of 2021.",
+    storyTitle: "The Verdo family",
+    storyText: "A family of hunters, and a ranch named for their son. Founded in 2019 by the Verdo family, the ranch welcomes each group in person. The lodge was built in the summer of 2021.",
     storyLink: "Read the story",
   },
 } as const;

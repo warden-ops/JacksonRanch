@@ -1,14 +1,12 @@
 ---
 import { contact, route, type Locale } from "../data/site";
 import { ui } from "../i18n/ui";
+import CallLines from "./CallLines.astro";
 
 interface Props { locale: Locale; }
 const { locale } = Astro.props;
 const t = ui[locale];
 const f = t.form;
-const tel = locale === "fr" ? contact.vanessaTel : contact.charlesTel;
-const who = locale === "fr" ? "Vanessa Garneau" : "Charles Verdo";
-const display = locale === "fr" ? contact.vanessaDisplay : contact.charlesDisplay;
 ---
 
 <div class="book-grid">
@@ -132,21 +130,10 @@ const display = locale === "fr" ? contact.vanessaDisplay : contact.charlesDispla
     <noscript><p>{f.noscript}</p></noscript>
   </form>
   <aside>
-    <article class="contact-card">
-      <h3>Vanessa Garneau</h3>
-      <p>{t.vanessaRole}</p>
-      <p><a href={`tel:${contact.vanessaTel}`}>{contact.vanessaDisplay}</a> <span class="tag">{t.pending}</span></p>
-      <p class="fine">{t.vanessaNote}</p>
-    </article>
-    <article class="contact-card">
-      <h3>Charles Verdo</h3>
-      <p>{t.charlesRole}</p>
-      <p><a href={`tel:${contact.charlesTel}`}>{contact.charlesDisplay}</a></p>
-    </article>
-    <article class="contact-card">
-      <h3>{t.jonathanRole}</h3>
-      <p><span class="tag">{t.pending}</span></p>
-      <p class="fine">{t.jonathanNote}</p>
+    <article class="contact-card contact-card-call">
+      <h3>{t.callTitle}</h3>
+      <p>{t.callText}</p>
+      <CallLines locale={locale} tone="light" />
     </article>
     <article class="contact-card">
       <h3>{t.emailLabel}</h3>
@@ -159,7 +146,6 @@ const display = locale === "fr" ? contact.vanessaDisplay : contact.charlesDispla
       </p>
       <p class="fine">{t.addressNote}</p>
       <p><a href={contact.maps} target="_blank" rel="noopener noreferrer">{t.map} <span class="sr-only">({t.newTab})</span></a></p>
-      <p><a class="btn btn-ink" href={`tel:${tel}`}>{locale === "fr" ? t.callName : t.callName}, {who} {display}</a></p>
     </article>
   </aside>
 </div>

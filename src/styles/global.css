@@ -798,3 +798,79 @@ th { font-size: 0.78rem; letter-spacing: 0.08em; text-transform: uppercase; }
   .hero, .page-hero { min-height: 0; color: black; }
   a { text-decoration: underline; }
 }
+
+/* 2026-12-08 : appels FR/EN, tarifs USD, galerie saison 2026 */
+.team { grid-template-columns: repeat(2, minmax(0, 380px)); }
+.call-lines { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.7rem; margin: 1.3rem 0; max-width: 46rem; }
+.call-line {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  grid-template-areas: "lang name" "lang num";
+  column-gap: 0.9rem;
+  align-items: center;
+  padding: 0.85rem 1.1rem;
+  min-height: 64px;
+  text-decoration: none;
+  border: 1px solid var(--gold);
+  background: rgba(29, 29, 27, 0.55);
+  color: var(--paper);
+  transition: background 0.2s var(--ease), border-color 0.2s var(--ease);
+}
+.call-line:hover, .call-line:focus-visible { background: rgba(240, 145, 0, 0.18); border-color: var(--accent); }
+.call-lang {
+  grid-area: lang;
+  align-self: stretch;
+  display: flex;
+  align-items: center;
+  padding-right: 0.9rem;
+  border-right: 1px solid rgba(221, 192, 128, 0.45);
+  font-size: 0.78rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--gold);
+  font-weight: 600;
+}
+.call-name { grid-area: name; font-size: 0.92rem; opacity: 0.9; }
+.call-num { grid-area: num; font-family: var(--serif); font-size: 1.45rem; line-height: 1.15; color: var(--paper); }
+.call-line:first-child { border-color: var(--accent); }
+.call-lines-light .call-line { background: transparent; color: var(--ink); border-color: rgba(29, 29, 27, 0.35); }
+.call-lines-light .call-line:first-child { border-color: var(--accent); }
+.call-lines-light .call-lang { color: var(--brown); border-right-color: rgba(29, 29, 27, 0.2); }
+.call-lines-light .call-num { color: var(--ink); }
+.call-lines-light .call-line:hover { background: rgba(240, 145, 0, 0.12); }
+.call-lines-compact { margin-top: 1.4rem; }
+.call-lines-compact .call-num { font-size: 1.25rem; }
+.contact-card-call .call-lines { grid-template-columns: 1fr; }
+
+.pricing-band { background: rgba(29, 29, 27, 0.96); color: var(--paper); border-top: 3px solid var(--accent); }
+.pricing-band .eyebrow { color: var(--gold); }
+.pricing-band .eyebrow::before { background: var(--gold); }
+.pricing-band h2 { color: var(--paper); }
+.pricing-band .fine { color: var(--gold); }
+.price-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; margin: 1.6rem 0 0.8rem; }
+.price-card { padding: 1.3rem 1.3rem 1.1rem; border: 1px solid rgba(221, 192, 128, 0.45); background: rgba(246, 246, 244, 0.04); display: flex; flex-direction: column; }
+.price-card h3 { color: var(--paper); margin-bottom: 0.4rem; }
+.price-card p { margin: 0 0 0.9rem; }
+.price-tag { margin-top: auto !important; font-family: var(--serif); font-size: 1.25rem; color: var(--paper); }
+.price-tag .usd { display: inline-block; margin-right: 0.4rem; padding: 0.15rem 0.5rem; background: var(--accent); color: var(--ink); font-family: var(--sans); font-size: 0.8rem; font-weight: 700; letter-spacing: 0.06em; vertical-align: middle; }
+
+.season-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0.7rem; margin-top: 1.4rem; }
+.season-grid figure { margin: 0; overflow: hidden; background: var(--ink); }
+.season-grid img { width: 100%; height: 100%; aspect-ratio: 4 / 3; object-fit: cover; transition: transform 0.6s var(--ease); }
+.season-grid figure:hover img { transform: scale(1.03); }
+.season-grid .season-lead { grid-column: span 2; grid-row: span 2; }
+
+@media (max-width: 979px) {
+  .team, .price-grid { grid-template-columns: 1fr; }
+  .season-grid { grid-template-columns: 1fr 1fr; }
+}
+@media (max-width: 760px) {
+  .call-lines { grid-template-columns: 1fr; }
+  .season-grid .season-lead { grid-column: span 2; grid-row: auto; }
+  .sticky-bar.sticky-bar-3 { grid-template-columns: 1fr 1fr 1fr; }
+  .sticky-bar.sticky-bar-3 a { font-size: 0.86rem; padding: 0 0.3rem; text-align: center; }
+  .sticky-bar.sticky-bar-3 a + a { border-left: 1px solid rgba(221, 192, 128, 0.3); }
+}
+.call-num { white-space: nowrap; }
+.band-card .call-lines { grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); }
+.site-footer a[href^="tel:"] { white-space: nowrap; }

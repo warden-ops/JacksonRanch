@@ -36,11 +36,17 @@ export type Copy = {
   addressLabel: string;
   map: string;
   emailLabel: string;
-  vanessaRole: string;
   charlesRole: string;
   jonathanRole: string;
   jonathanNote: string;
-  vanessaNote: string;
+  callFr: string;
+  callEn: string;
+  callTitle: string;
+  callText: string;
+  pricesTitle: string;
+  pricesUsd: string;
+  pricesText: string;
+  pricesNote: string;
   addressNote: string;
   notFoundTitle: string;
   notFoundText: string;
@@ -166,7 +172,7 @@ export const ui: Record<Locale, Copy> = {
     langLabel: "English",
     langShort: "EN",
     call: "Appeler",
-    callName: "Appeler Vanessa",
+    callName: "Appeler",
     stickyBook: "Réserver",
     home: "Accueil",
     crumbs: "Fil d'Ariane",
@@ -186,11 +192,17 @@ export const ui: Record<Locale, Copy> = {
     addressLabel: "Adresse publiée pour le ranch",
     map: "Voir l'itinéraire",
     emailLabel: "Courriel",
-    vanessaRole: "Français",
-    charlesRole: "English",
-    jonathanRole: "Jonathan Verdo",
-    vanessaNote: "Le site actuel publie le 819 580-9218. Une signature courriel indique le 819 565-9076.",
-    jonathanNote: "Le numéro publié n'est pas le même partout : 819 572-9076, et le 819 580-9218 à côté de son nom sur la page À propos.",
+    charlesRole: "Appels en anglais",
+    jonathanRole: "Appels en français",
+    jonathanNote: "Jonathan répond en français.",
+    callFr: "Français",
+    callEn: "English",
+    callTitle: "Parlez directement à la famille Verdo",
+    callText: "Le plus simple, c'est un appel. Jonathan répond en français, Charles répond en anglais.",
+    pricesTitle: "Tarifs de la saison",
+    pricesUsd: "Prix en dollars américains (USD), sur demande",
+    pricesText: "Forfaits de 4 jours / 3 nuits. Le prix suit le score SCI du trophée visé, du wapiti au cerf rouge, et le plan d'hébergement choisi. Appelez-nous : vous recevez la grille complète en USD.",
+    pricesNote: "Tous les montants sont en dollars américains (USD).",
     addressNote: "Cette adresse est celle du site actuel. Une signature courriel et la déclaration de confidentialité en indiquent d'autres, à Sherbrooke.",
     notFoundTitle: "Page introuvable",
     notFoundText: "Cette adresse ne correspond à aucune page. Revenez à l'accueil ou planifiez une chasse.",
@@ -230,8 +242,8 @@ export const ui: Record<Locale, Copy> = {
       consentAfter: ".",
       submit: "Envoyer ma demande",
       endpointNote: "L'envoi en ligne sera branché quand le destinataire sera confirmé. D'ici là, la demande ne part pas du site.",
-      status: "L'envoi en ligne n'est pas encore activé : le destinataire reste à confirmer. Appelez Vanessa au 819 580-9218 ou écrivez à info@jacksonranchelkoutfitters.com. Vos réponses restent affichées ici.",
-      noscript: "Le formulaire a besoin de JavaScript pour la validation. Appelez le 819 580-9218 ou écrivez à info@jacksonranchelkoutfitters.com.",
+      status: "L'envoi en ligne n'est pas encore activé : le destinataire reste à confirmer. Appelez Jonathan au 819 572-9076 (français) ou Charles au 819 822-8051 (anglais), ou écrivez à info@jacksonranchelkoutfitters.com. Vos réponses restent affichées ici.",
+      noscript: "Le formulaire a besoin de JavaScript pour la validation. Appelez le 819 572-9076 (français) ou le 819 822-8051 (anglais), ou écrivez à info@jacksonranchelkoutfitters.com.",
       summary: "Le formulaire contient des erreurs.",
       choose: "Choisir",
       errors: {
@@ -276,7 +288,7 @@ export const ui: Record<Locale, Copy> = {
     langLabel: "Français",
     langShort: "FR",
     call: "Call",
-    callName: "Call Charles",
+    callName: "Call",
     stickyBook: "Book",
     home: "Home",
     crumbs: "Breadcrumb",
@@ -296,11 +308,17 @@ export const ui: Record<Locale, Copy> = {
     addressLabel: "Ranch address published on the current site",
     map: "Get directions",
     emailLabel: "Email",
-    vanessaRole: "French",
-    charlesRole: "English",
-    jonathanRole: "Jonathan Verdo",
-    vanessaNote: "The current site lists 819 580-9218. An email signature lists 819 565-9076.",
-    jonathanNote: "The published number is not the same everywhere: 819 572-9076, and 819 580-9218 next to his name on the About page.",
+    charlesRole: "English calls",
+    jonathanRole: "French calls",
+    jonathanNote: "Jonathan answers in French.",
+    callFr: "Français",
+    callEn: "English",
+    callTitle: "Talk directly to the Verdo family",
+    callText: "A phone call is the easiest way. Charles answers in English, Jonathan answers in French.",
+    pricesTitle: "Season rates",
+    pricesUsd: "Prices in US dollars (USD), on request",
+    pricesText: "4-day / 3-night packages. The price follows the SCI score of the trophy you want, elk or red stag, and the lodging plan you choose. Call us and we will send the full rate card in USD.",
+    pricesNote: "All amounts are in US dollars (USD).",
     addressNote: "This is the address on the current site. An email signature and the privacy statement list other addresses in Sherbrooke.",
     notFoundTitle: "Page not found",
     notFoundText: "This address does not match a page. Return home or plan a hunt.",
@@ -340,8 +358,8 @@ export const ui: Record<Locale, Copy> = {
       consentAfter: ".",
       submit: "Send my request",
       endpointNote: "Online sending will be connected once the recipient is confirmed. Until then, the request does not leave this page.",
-      status: "Online sending is not active yet: the recipient is still to be confirmed. Call Charles at 819 822-8051 or write to info@jacksonranchelkoutfitters.com. Your answers stay on this page.",
-      noscript: "The form needs JavaScript for validation. Call 819 822-8051 or write to info@jacksonranchelkoutfitters.com.",
+      status: "Online sending is not active yet: the recipient is still to be confirmed. Call Charles at 819 822-8051 (English) or Jonathan at 819 572-9076 (French), or write to info@jacksonranchelkoutfitters.com. Your answers stay on this page.",
+      noscript: "The form needs JavaScript for validation. Call 819 822-8051 (English) or 819 572-9076 (French), or write to info@jacksonranchelkoutfitters.com.",
       summary: "The form has errors.",
       choose: "Choose",
       errors: {

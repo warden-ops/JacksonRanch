@@ -21,7 +21,7 @@ const faqFr = [
   { q: "Comment voyagent les armes des non-résidents?", a: "À confirmer. Le transport des armes à la frontière n'est pas décrit sur le site actuel." },
   { q: "Comment se font la découpe et le transport de la viande?", a: "À confirmer." },
   { q: "Y a-t-il du réseau cellulaire et du wifi?", a: "À confirmer." },
-  { q: "Quelles langues sont parlées?", a: "Vanessa Garneau accueille en français. Charles Verdo accueille en anglais. Les autres langues sont à confirmer." },
+  { q: "Quelles langues sont parlées?", a: "Appelez Jonathan Verdo au 819 572-9076 pour le français, ou Charles Verdo au 819 822-8051 pour l'anglais." },
   { q: "Le lodge se loue-t-il sans forfait de chasse?", a: "À confirmer. Aucune offre de séjour sans chasse n'est publiée." },
 ];
 
@@ -40,12 +40,12 @@ const faqEn = [
   { q: "How do non-residents travel with firearms?", a: "To be confirmed. Border transport of firearms is not described on the current site." },
   { q: "How are meat cutting and transport handled?", a: "To be confirmed." },
   { q: "Is there cell service and wifi?", a: "To be confirmed." },
-  { q: "Which languages are spoken?", a: "Vanessa Garneau hosts in French. Charles Verdo hosts in English. Other languages are to be confirmed." },
+  { q: "Which languages are spoken?", a: "Call Charles Verdo at 819 822-8051 for English, or Jonathan Verdo at 819 572-9076 for French." },
   { q: "Can the lodge be booked without a hunt?", a: "To be confirmed. No non-hunting stay is published." },
 ];
 
-const priceNoteFr = "Les tarifs sont sur demande. Des montants différents circulent dans les documents du ranch, alors aucun prix n'est affiché tant qu'ils ne sont pas confirmés.";
-const priceNoteEn = "Rates are on request. Different figures appear in the ranch's documents, so no price is shown until they are confirmed.";
+const priceNoteFr = "Les tarifs sont en dollars américains (USD), sur demande.";
+const priceNoteEn = "Rates are in US dollars (USD), on request.";
 
 export const pages: Record<Locale, Record<string, Page>> = {
   fr: {
@@ -221,10 +221,11 @@ export const pages: Record<Locale, Record<string, Page>> = {
       photo: { src: "/photos/lodge-exterieur-soir-1200.webp", w: 1200, h: 700, alt: "Jackson Lodge au crépuscule", srcset: "/photos/lodge-exterieur-soir-1200.webp 1200w, /photos/lodge-exterieur-soir-2400.webp 2400w" },
       cta: true,
       blocks: [
+        { type: "pricing" },
         {
           type: "plans",
           title: "Deux plans",
-          intro: "Le prix par personne est sur demande. Dites-nous le trophée visé et nous vous envoyons la grille.",
+          intro: "Le prix par personne est en USD, sur demande. Dites-nous le trophée visé et nous vous envoyons la grille.",
           leftTitle: "Plan Européen",
           leftPoints: [
             "Le lodge, les véhicules et les guides.",
@@ -418,12 +419,12 @@ export const pages: Record<Locale, Record<string, Page>> = {
       tone: "story",
       photo: { src: "/photos/chasseurs-trio-wapiti-fougeres-large-1200.webp", w: 1200, h: 618, alt: "Chasseurs et wapiti dans les fougères" },
       cta: true,
-      blocks: [{ type: "gallery" }, { type: "videos" }],
+      blocks: [{ type: "season" }, { type: "gallery" }, { type: "videos" }],
     },
     "a-propos": {
       id: "about",
-      title: "Notre histoire | Famille Verdo-Garneau",
-      description: "Jackson Ranch Elk Outfitters, ouvert en 2019 par la famille Verdo-Garneau à Saint-Isidore-de-Clifton. Le ranch porte le nom de leur fils, Jackson.",
+      title: "Notre histoire | La famille Verdo",
+      description: "Jackson Ranch Elk Outfitters, fondé en 2019 par la famille Verdo à Saint-Isidore-de-Clifton. Le ranch porte le nom de leur fils, Jackson.",
       eyebrow: "La famille",
       h1: "Notre histoire",
       lede: "Une passion de famille, transmise de génération en génération.",
@@ -434,7 +435,7 @@ export const pages: Record<Locale, Record<string, Page>> = {
         {
           type: "prose",
           paragraphs: [
-            "La famille Verdo a chassé dans plusieurs pays. La chasse au wapiti est celle qui lui procure la plus forte émotion. En 2019, la famille Verdo-Garneau ouvre Jackson Ranch Elk Outfitters. Le ranch porte le nom de leur fils, Jackson.",
+            "La famille Verdo a chassé dans plusieurs pays. La chasse au wapiti est celle qui lui procure la plus forte émotion. En 2019, la famille Verdo fonde Jackson Ranch Elk Outfitters. Le ranch porte le nom de leur fils, Jackson.",
             "Le projet propose des forfaits de chasse au wapiti et au cerf rouge, avec une génétique développée pour offrir un trophée d'envergure. En 2021, la construction du Jackson Lodge est terminée. L'équipe accueille chaque groupe personnellement.",
           ],
         },
@@ -500,10 +501,10 @@ export const pages: Record<Locale, Record<string, Page>> = {
         { type: "prose", title: "16. Indemnisation", paragraphs: ["Vous nous indemnisez pour les réclamations liées à votre violation de ces conditions ou des lois applicables."] },
         { type: "prose", title: "17. Non-renonciation", paragraphs: ["Le fait de ne pas appliquer une clause n'emporte pas renonciation."] },
         { type: "prose", title: "18. Langue", paragraphs: ["Le texte actuel indique que les conditions seront traduites exclusivement en anglais et que les avis seront rédigés dans cette langue. Cette clause est à confirmer, puisque le site est bilingue."] },
-        { type: "prose", title: "19. Accord intégral", paragraphs: ["Ces conditions, la déclaration de confidentialité et la politique de témoins forment l'accord relatif à l'utilisation du site entre vous et Vanessa Garneau."] },
+        { type: "prose", title: "19. Accord intégral", paragraphs: ["Ces conditions, la déclaration de confidentialité et la politique de témoins forment l'accord relatif à l'utilisation du site entre vous et Jackson Ranch Elk Outfitters."] },
         { type: "prose", title: "20. Mises à jour", paragraphs: ["Nous pouvons mettre à jour ces conditions. La date en tête de page est la dernière révision publiée. L'utilisation continue du site vaut acceptation."] },
         { type: "prose", title: "21. Droit applicable", paragraphs: ["Les conditions sont régies par les lois du Canada. Les tribunaux du Canada sont compétents. Une clause invalide est réduite dans la mesure du possible, sans affecter le reste."] },
-        { type: "prose", title: "22. Contact", paragraphs: ["Le site est détenu et exploité par Vanessa Garneau. Pour ces conditions, utilisez le téléphone publié sur le site. Ce numéro est à confirmer."] },
+        { type: "prose", title: "22. Contact", paragraphs: ["Le site est détenu et exploité par Jackson Ranch Elk Outfitters. Pour ces conditions, écrivez à info@jacksonranchelkoutfitters.com ou appelez le 819 572-9076."] },
         { type: "prose", title: "23. Version PDF", paragraphs: ["Le site actuel offre aussi un téléchargement PDF. Le fichier n'est pas repris ici. À confirmer au moment de la mise en ligne."] },
       ],
     },
@@ -528,7 +529,7 @@ export const pages: Record<Locale, Record<string, Page>> = {
         { type: "prose", title: "8. Modifications", paragraphs: ["Nous pouvons modifier cette déclaration. La date du texte source est le 9 septembre 2026."] },
         { type: "prose", title: "9. Vos droits", paragraphs: ["Vous pouvez demander l'accès, une copie dans un format courant, la correction ou la suppression, et retirer votre consentement sous réserve des limites légales ou contractuelles. Vous pouvez aussi vous adresser au Commissariat à la protection de la vie privée du Canada si un désaccord sur la LPRPDE n'est pas réglé. Une version adaptée peut être demandée en cas de handicap sensoriel, lorsque c'est raisonnable."] },
         { type: "prose", title: "10. Enfants", paragraphs: ["Le site n'est pas destiné aux enfants. Nous ne cherchons pas à recueillir de renseignements auprès d'une personne sous l'âge de consentement de son lieu de résidence."] },
-        { type: "prose", title: "11. Coordonnées publiées", paragraphs: ["Responsable publiée : Vanessa Garneau. Adresse indiquée dans la déclaration actuelle : 2295, chemin Saint-Roch Nord, Sherbrooke (Québec) J1N 0H2. Téléphone publié : 819 580-9218. Courriel : info@jacksonranchelkoutfitters.com. Le ranch publie aussi le 375, 9e Rang, Saint-Isidore-de-Clifton (Québec) J0B 2X0. À confirmer."] },
+        { type: "prose", title: "11. Coordonnées publiées", paragraphs: ["Responsable : Jackson Ranch Elk Outfitters. Adresse : 375, 9e Rang, Saint-Isidore-de-Clifton (Québec) J0B 2X0. Téléphone : 819 572-9076. Courriel : info@jacksonranchelkoutfitters.com."] },
         { type: "note", text: "Le formulaire « Planifier une chasse » demande un consentement distinct (Loi 25) pour répondre à la demande. Tant que le destinataire n'est pas branché, aucune donnée n'est transmise." },
       ],
     },
@@ -649,7 +650,8 @@ export const pages: Record<Locale, Record<string, Page>> = {
       photo: { src: "/photos/lodge-exterieur-soir-1200.webp", w: 1200, h: 700, alt: "Jackson Lodge at dusk", srcset: "/photos/lodge-exterieur-soir-1200.webp 1200w, /photos/lodge-exterieur-soir-2400.webp 2400w" },
       cta: true,
       blocks: [
-        { type: "plans", title: "Two plans", intro: "The price per person is on request. Tell us the trophy you want and we will send the card.", leftTitle: "European plan", leftPoints: ["The lodge, the vehicles and the guides.", "You bring your food and cook at your own pace.", "Bedding included."], rightTitle: "American plan", rightPoints: ["The table is looked after.", "The chef cooks three meals to your tastes and restrictions.", "A full bar after the hunt.", "Bedding included."], foot: priceNoteEn },
+        { type: "pricing" },
+        { type: "plans", title: "Two plans", intro: "The price per person is in USD, on request. Tell us the trophy you want and we will send the card.", leftTitle: "European plan", leftPoints: ["The lodge, the vehicles and the guides.", "You bring your food and cook at your own pace.", "Bedding included."], rightTitle: "American plan", rightPoints: ["The table is looked after.", "The chef cooks three meals to your tastes and restrictions.", "A full bar after the hunt.", "Bedding included."], foot: priceNoteEn },
         { type: "list", title: "Included for the group", items: ["Airport greeting.", "Jackson Lodge, prepared before you arrive.", "3 ATVs, 3 side-by-sides, 1 Argo, fuel included.", "A shooting range on arrival to sight the weapons.", "Guides for the hunt."] },
         { type: "cards", title: "Around the package", items: [
           { title: "Non-hunting guests", text: "Guests who do not hunt pay lodging only." },
@@ -745,12 +747,12 @@ export const pages: Record<Locale, Record<string, Page>> = {
       tone: "story",
       photo: { src: "/photos/chasseurs-trio-wapiti-fougeres-large-1200.webp", w: 1200, h: 618, alt: "Hunters and an elk in the ferns" },
       cta: true,
-      blocks: [{ type: "gallery" }, { type: "videos" }],
+      blocks: [{ type: "season" }, { type: "gallery" }, { type: "videos" }],
     },
     about: {
       id: "about",
-      title: "Our story | The Verdo-Garneau family",
-      description: "Jackson Ranch Elk Outfitters, opened in 2019 by the Verdo-Garneau family in Saint-Isidore-de-Clifton. The ranch is named for their son, Jackson.",
+      title: "Our story | The Verdo family",
+      description: "Jackson Ranch Elk Outfitters, founded in 2019 by the Verdo family in Saint-Isidore-de-Clifton. The ranch is named for their son, Jackson.",
       eyebrow: "The family",
       h1: "Our story",
       lede: "A family passion, passed from one generation to the next.",
@@ -758,7 +760,7 @@ export const pages: Record<Locale, Record<string, Page>> = {
       clip: "rays",
       cta: true,
       blocks: [
-        { type: "prose", paragraphs: ["The Verdo family has hunted in several countries. Elk hunting is the one that moves them most. In 2019 the Verdo-Garneau family opened Jackson Ranch Elk Outfitters. The ranch is named for their son, Jackson.", "The project offers elk and red stag hunts, with genetics developed for a trophy of real size. In 2021 Jackson Lodge was finished. The team welcomes each group in person."] },
+        { type: "prose", paragraphs: ["The Verdo family has hunted in several countries. Elk hunting is the one that moves them most. In 2019 the Verdo family founded Jackson Ranch Elk Outfitters. The ranch is named for their son, Jackson.", "The project offers elk and red stag hunts, with genetics developed for a trophy of real size. In 2021 Jackson Lodge was finished. The team welcomes each group in person."] },
         { type: "team" },
         { type: "note", text: "Media partner named on the current site: Chassomaniak. To be confirmed if the partnership is still active.", href: "https://www.chassomaniak.com/", hrefLabel: "chassomaniak.com" },
         { type: "videos" },
@@ -816,10 +818,10 @@ export const pages: Record<Locale, Record<string, Page>> = {
         { type: "prose", title: "16. Indemnity", paragraphs: ["You indemnify us for claims arising from your breach of these terms or of applicable law."] },
         { type: "prose", title: "17. No waiver", paragraphs: ["A failure to enforce a clause is not a waiver."] },
         { type: "prose", title: "18. Language", paragraphs: ["The current text says the terms will be translated exclusively into English and that notices will be written in that language. This clause is to be confirmed, because the site is bilingual."] },
-        { type: "prose", title: "19. Entire agreement", paragraphs: ["These terms, the privacy statement and the cookie policy are the agreement about use of the site between you and Vanessa Garneau."] },
+        { type: "prose", title: "19. Entire agreement", paragraphs: ["These terms, the privacy statement and the cookie policy are the agreement about use of the site between you and Jackson Ranch Elk Outfitters."] },
         { type: "prose", title: "20. Updates", paragraphs: ["We may update these terms. The date at the top is the last published revision. Continued use means acceptance."] },
         { type: "prose", title: "21. Governing law", paragraphs: ["The terms are governed by the laws of Canada. The courts of Canada have jurisdiction. An invalid clause is reduced as far as possible, and the rest stands."] },
-        { type: "prose", title: "22. Contact", paragraphs: ["The site is owned and operated by Vanessa Garneau. For these terms, use the phone number published on the site. That number is to be confirmed."] },
+        { type: "prose", title: "22. Contact", paragraphs: ["The site is owned and operated by Jackson Ranch Elk Outfitters. For these terms, write to info@jacksonranchelkoutfitters.com or call 819 822-8051."] },
         { type: "prose", title: "23. PDF", paragraphs: ["The current site also offers a PDF download. That file is not included here. To be confirmed at launch."] },
       ],
     },
@@ -844,7 +846,7 @@ export const pages: Record<Locale, Record<string, Page>> = {
         { type: "prose", title: "8. Changes", paragraphs: ["We may change this statement. The source text is dated 9 September 2026."] },
         { type: "prose", title: "9. Your rights", paragraphs: ["You may ask for access, a copy in a common format, correction or deletion, and you may withdraw consent subject to legal or contractual limits. You may also contact the Office of the Privacy Commissioner of Canada if a PIPEDA disagreement is not resolved. An alternate format can be requested for a sensory disability when that is reasonable."] },
         { type: "prose", title: "10. Children", paragraphs: ["The site is not meant for children. We do not seek information from anyone under the age of consent where they live."] },
-        { type: "prose", title: "11. Published contact", paragraphs: ["Published contact: Vanessa Garneau. Address in the current statement: 2295, chemin Saint-Roch Nord, Sherbrooke, Quebec J1N 0H2. Published phone: 819 580-9218. Email: info@jacksonranchelkoutfitters.com. The ranch also publishes 375, 9e Rang, Saint-Isidore-de-Clifton, Quebec J0B 2X0. To be confirmed."] },
+        { type: "prose", title: "11. Published contact", paragraphs: ["Contact: Jackson Ranch Elk Outfitters. Address: 375, 9e Rang, Saint-Isidore-de-Clifton, Quebec J0B 2X0. Phone: 819 822-8051 (English) or 819 572-9076 (French). Email: info@jacksonranchelkoutfitters.com."] },
         { type: "note", text: "The Plan my hunt form asks for separate consent to answer the request. Until the recipient is connected, no data is sent." },
       ],
     },
