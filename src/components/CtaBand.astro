@@ -1,0 +1,26 @@
+---
+import { route, type Locale } from "../data/site";
+import { ui } from "../i18n/ui";
+import Media from "./Media.astro";
+import CallLines from "./CallLines.astro";
+
+interface Props { locale: Locale; }
+const { locale } = Astro.props;
+const t = ui[locale];
+---
+
+<section class="band cta-band" aria-labelledby="cta-title">
+  <Media clip="camp" />
+  <div class="shade"></div>
+  <p class="ambi">{t.atmosphere}</p>
+  <div class="wrap">
+    <div class="band-card reveal">
+      <h2 id="cta-title">{t.ctaTitle}</h2>
+      <p>{t.ctaText}</p>
+      <CallLines locale={locale} tone="dark" />
+      <div class="actions">
+        <a class="btn btn-primary" href={route(locale, "book")}>{t.bookLong}</a>
+      </div>
+    </div>
+  </div>
+</section>
